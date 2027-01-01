@@ -1,0 +1,7 @@
+"","mean_control","mean_AD","log2_diff","p_value","adj_p","direction"
+"PSEN1",4.9,4.967,0.067,0.7448,0.8938,"higher in AD"
+"APP",9.8524,10.2311,0.3787,0.0066,0.0395,"higher in AD"
+"APOE",8.5779,8.2486,-0.3294,0.3035,0.4552,"lower in AD"
+"MAPT",8.1073,8.4807,0.3735,0.0157,0.0471,"higher in AD"
+"BACE1",7.6396,7.6427,0.0031,0.9836,0.9836,"higher in AD"
+"TREM2",3.7063,4.6513,0.945,0.0595,0.119,"higher in AD"
